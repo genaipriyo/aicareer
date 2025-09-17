@@ -1,6 +1,6 @@
 from google import genai
 import streamlit as st
-advisor = genai.Client(api_key="AIzaSyADPQpx3AqVNVOSKM35MxPxwQRjdBqS0Pw")
+advisor = genai.Client(api_key="AIzaSyASPhDu2AO58DeiKtCZxN8MGNzvkIAg5kQ")
 st.title("Sample page")
 age=st.text_input("what is your age")
 qualification = st.text_input("What is your qualification")
